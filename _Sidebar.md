@@ -6,6 +6,7 @@
 
 * [Overview](Home)
 * [Getting Started](Getting-Started)
+* [Complete API Reference](API-Reference)
 
 ---
 
